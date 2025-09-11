@@ -34,7 +34,11 @@ void PhoneBook::DeleteAbonent(const char* n)
 		{
 			for (int j = i; j < size - 1; j++)
 			{
-				abonents[j] = abonents[j + 1];
+				abonents[j].SetName(abonents[j + 1].GetName());
+				abonents[j].SetHome(abonents[j + 1].GetHome());
+				abonents[j].SetWork(abonents[j + 1].GetWork());
+				abonents[j].SetMobile(abonents[j + 1].GetMobile());
+				abonents[j].SetInfo(abonents[j + 1].GetInfo());
 			}
 			size--;
 			cout << "Abonent deleted\n";

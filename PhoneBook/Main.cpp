@@ -40,7 +40,6 @@ int main()
 		{
 			char name[100];
 			cout << "Enter name to delete: ";
-			cin.ignore();
 			cin.getline(name, 100);
 			book.DeleteAbonent(name);
 		}
@@ -49,7 +48,6 @@ int main()
 		{
 			char name[100];
 			cout << "Enter name to find: ";
-			cin.ignore();
 			cin.getline(name, 100);
 			book.FindAbonent(name);
 		}
